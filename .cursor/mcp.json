@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mcp-test-server": {
+      "url": "http://127.0.0.1:8000/mcp",
+      "headers": {
+        "Authorization": "Bearer test-secret-token"
+      }
+    }
+  }
+}
